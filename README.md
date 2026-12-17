@@ -1,172 +1,97 @@
-<div align="center">
+<h1 align="center">
+  Lei Wang (王雷)
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28" height="28" alt="👋">
+</h1>
 
+<p align="center">
+  <strong>Ph.D. Candidate at Nankai University</strong><br>
+  PCA Lab, VCIP · College of Computer Science · Tianjin, China
+</p>
+
+<p align="center">
+  <a href="https://gudaochangsheng.github.io/"><strong>Homepage</strong></a> ·
+  <a href="https://scholar.google.com/citations?user=6Z66DAwAAAAJ&amp;hl=zh-CN">Google Scholar</a> ·
+  <a href="https://huggingface.co/gudaochangsheng">Hugging Face</a> ·
+  <a href="https://modelscope.cn/profile/gudaochangsheng98">ModelScope</a>
+</p>
+
+## Research Interests
+
+I work on **efficient and controllable visual generation** with diffusion models. Two questions guide my research:
+
+**How can a video model preserve a subject’s identity as the scene changes?**<br>
+In [RefAlign](https://gudaochangsheng.github.io/RefAlign-Page/), we use **representation alignment** to keep the subject recognizable across frames. During training, we align the video model’s reference image features with those of a visual foundation model.
+
+**How can we reduce denoising steps without sacrificing visual quality?**<br>
+In [WaDi](https://gudaochangsheng.github.io/WaDi-Page/), we use low-rank rotations to adjust weight directions during **diffusion model distillation**. We extended this approach from one-step image synthesis to few-step video generation with Wan2.1 and the 33B MiniMax-H3 audio-video model.
+
+My work spans text-to-image (T2I), text-to-video (T2V), image-to-video (I2V), and reference-to-video generation. Earlier, I studied **gait recognition** through spatiotemporal representation learning.
+
+> **Open to collaboration.** I welcome [research collaborations](https://gudaochangsheng.github.io/) on video generation for top-tier conferences, especially on subject consistency and diffusion distillation.
+
+## Selected Papers & Projects
+
+| Paper | Focus | Resources |
+| :--- | :--- | :--- |
+| [**RefAlign**](https://arxiv.org/abs/2603.25743) · ECCV 2026 | Representation alignment for reference-to-video generation | [Project](https://gudaochangsheng.github.io/RefAlign-Page/) · [Code](https://github.com/gudaochangsheng/RefAlign) |
+| [**WaDi (extended)**](https://arxiv.org/abs/2612.12549) · arXiv 2026 | Few-step image and video generation | [Code](https://github.com/gudaochangsheng/WaDi) · [Image demo](https://huggingface.co/spaces/gudaochangsheng/WaDi-1.5) · [Video demo](https://huggingface.co/spaces/gudaochangsheng/wadi_h3) |
+| [**WaDi**](https://arxiv.org/abs/2603.08258) · CVPR 2026 | Weight direction-aware distillation for one-step image synthesis | [Project](https://gudaochangsheng.github.io/WaDi-Page/) · [Code](https://github.com/gudaochangsheng/WaDi) |
+| [**MaskUNet**](https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Not_All_Parameters_Matter_Masking_Diffusion_Models_for_Enhancing_Generation_Ability_CVPR_2025_paper.html) · CVPR 2025 | Parameter masking to improve diffusion model quality and generalization | [Project](https://gudaochangsheng.github.io/MaskUnet-Page/) · [Code](https://github.com/gudaochangsheng/MaskUnet) |
+| [**TiUE**](https://openaccess.thecvf.com/content/CVPR2025/papers/Li_One-Way_Ticket_Time-Independent_Unified_Encoder_for_Distilling_Text-to-Image_Diffusion_Models_CVPR_2025_paper.pdf) · CVPR 2025 | Loop-free distillation for text-to-image diffusion models | [Code](https://github.com/sen-mao/Loopfree) |
+| [**HSTL**](https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Hierarchical_Spatio-Temporal_Representation_Learning_for_Gait_Recognition_ICCV_2023_paper.html) · ICCV 2023 | Coarse-to-fine spatiotemporal features for gait recognition | [Code](https://github.com/gudaochangsheng/HSTL) |
+| [**GaitMM**](https://ieeexplore.ieee.org/abstract/document/10221893) · ICIP 2023 | Learning gait patterns at multiple motion scales | [Code](https://github.com/gudaochangsheng/ourcode) |
+
+[Full publication list, author credits, and BibTeX →](https://gudaochangsheng.github.io/#publications)
+
+## Tools & Training
+
+- **Model development:** Python · PyTorch · Diffusers · DiffSynth-Studio · Hugging Face · OpenGait
+- **Distributed training:** CUDA · NCCL · 100+ GPUs
+- **Other tools:** C++ · Java · LaTeX
+
+## Academic Service
+
+**Conference reviewer** · CVPR, ECCV, NeurIPS, ACCV<br>
+**Journal reviewer** · IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
+
+## Open Source & Writing
+
+I’m [@gudaochangsheng](https://github.com/gudaochangsheng). I’m grateful to live in an open-source world.
+
+[CSDN](https://gudaochangsheng.blog.csdn.net/) · 7,300+ followers · 1.1M+ views &nbsp; | &nbsp; [Zhihu](https://www.zhihu.com/people/gudaochangsheng) · 1,000+ followers
+
+<p align="center">
+  <a href="https://github.com/gudaochangsheng">
+    <img width="56%" src="https://github-readme-stats-fork-alpha.vercel.app/api?username=gudaochangsheng&amp;custom_title=gudaochangsheng%27s%20GitHub%20Stats&amp;hide_border=false&amp;count_private=true&amp;show_icons=true&amp;rank_icon=percentile&amp;theme=transparent&amp;title_color=C58940&amp;icon_color=C58940" alt="gudaochangsheng’s GitHub statistics">
+  </a>
+  <a href="https://github.com/gudaochangsheng">
+    <img width="40%" src="https://github-readme-stats-phi-one-19.vercel.app/api/top-langs?username=gudaochangsheng&amp;custom_title=Most%20Used%20Languages&amp;layout=compact&amp;langs_count=8&amp;card_width=320&amp;theme=transparent&amp;title_color=C58940" alt="Most used programming languages">
+  </a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudaochangsheng/gudaochangsheng/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gudaochangsheng/gudaochangsheng/output/github-contribution-grid-snake.svg">
+  <img width="100%" alt="GitHub contribution graph with a snake animation" src="https://raw.githubusercontent.com/gudaochangsheng/gudaochangsheng/output/github-contribution-grid-snake.svg">
+</picture>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gudaochangsheng&amp;label=Profile%20Views&amp;color=C58940&amp;style=flat-square" alt="Profile views">
+  &nbsp; 🌱 Born 1998-11-03
+</p>
+
+---
+
+<div align="center">
 <pre>
  █████╗     ██╗     ██████╗     ██████╗
 ██╔══██╗    ██║    ██╔════╝    ██╔════╝
-███████║    ██║    ██║  ███╗   ██║     
-██╔══██║    ██║    ██║   ██║   ██║     
+███████║    ██║    ██║  ███╗   ██║
+██╔══██║    ██║    ██║   ██║   ██║
 ██║  ██║    ██║    ╚██████╔╝   ╚██████╗
 ╚═╝  ╚═╝    ╚═╝     ╚═════╝     ╚═════╝
 </pre>
-
-<h3>AI Generated Content</h3>
-
+<img src="https://readme-typing-svg.herokuapp.com/?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=C58940&amp;center=true&amp;vCenter=true&amp;pause=5000&amp;width=320&amp;height=34&amp;lines=AI-Generated+Content" alt="AI-Generated Content">
 </div>
 
-
-
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Cascadia+Code&weight=700&size=17&color=C98A4A&center=true&pause=100000&width=1000&lines=Hi,+I%27m+gudaochangsheng,+a+PhD+student+at+Nankai+University.;I+focus+on+Image%2FVideo+Generation,+Diffusion+Models,+and+Knowledge+Distillation." alt="Typing SVG"/>
-
-<p>
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="24px" height="24px" alt="wave"/>
-  <strong>I am open to research collaborations on video generation for top-tier conference publications.</strong>
-</p>
-
-<p>
-  <code>🌱 Born 1998-11-03</code>
-  <code>📍 Tianjin, China</code>
-  <code>🎓 Ph.D. Candidate @ Nankai University</code>
-</p>
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=gudaochangsheng&label=Profile%20Views&color=C58940&style=flat-square" />
-  <img src="https://img.shields.io/badge/Research-Diffusion%20Models-C58940?style=flat-square" />
-  <img src="https://img.shields.io/badge/Research-Video%20Generation-C58940?style=flat-square" />
-  <img src="https://img.shields.io/badge/Research-Knowledge%20Distillation-C58940?style=flat-square" />
-  <img src="https://img.shields.io/badge/Research-Image%20Generation-C58940?style=flat-square" />
-</p>
-
-</div>
-
----
-
-
-
-<div align="center">
-  <a href="https://github.com/gudaochangsheng">
-    <img
-      height="200"
-      src="https://github-readme-stats-fork-alpha.vercel.app/api?username=gudaochangsheng&custom_title=gudaochangsheng%27s%20GitHub%20Stats&hide_border=false&count_private=true&show_icons=true&rank_icon=percentile&bg_color=ffffff&title_color=2f80ed&text_color=333333&icon_color=2f80ed"
-    />
-  </a>
-  <a href="https://github.com/gudaochangsheng">
-    <img
-      height="200"
-      src="https://github-readme-stats-phi-one-19.vercel.app/api/top-langs?username=gudaochangsheng&custom_title=Most%20Used%20Languages&layout=compact&langs_count=8&card_width=320"
-    />
-  </a>
-</div>
-
-
-
----
-
-### 👋 About Me
-
-I am a Ph.D. candidate in **PCA Lab, VCIP, College of Computer Science, Nankai University**.
-
-I’m grateful to live in an open-source world.
-
----
-
-### 📌 Selected Publications
-
-<p align="left">
- <a href="https://arxiv.org/abs/2603.25743">
-    <img src="https://img.shields.io/badge/RefAlign-ECCV%202026-0f172a?style=flat-square&labelColor=3b82f6" alt="RefAlign">
-  </a>
-  <a href="https://arxiv.org/abs/2603.08258">
-    <img src="https://img.shields.io/badge/WaDi-CVPR%202026-0f172a?style=flat-square&labelColor=3b82f6" alt="WaDi">
-  </a>
-  <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Wang_Not_All_Parameters_Matter_Masking_Diffusion_Models_for_Enhancing_Generation_Ability_CVPR_2025_paper.html">
-    <img src="https://img.shields.io/badge/MaskUnet-CVPR%202025-0f172a?style=flat-square&labelColor=3b82f6" alt="MaskUnet">
-  </a>
-  <a href="https://ieeexplore.ieee.org/abstract/document/10221893">
-    <img src="https://img.shields.io/badge/GaitMM-ICIP%202023-0f172a?style=flat-square&labelColor=8b5cf6" alt="GaitMM">
-  </a>
-  <a href="https://openaccess.thecvf.com/content/ICCV2023/html/Wang_Hierarchical_Spatio-Temporal_Representation_Learning_for_Gait_Recognition_ICCV_2023_paper.html">
-    <img src="https://img.shields.io/badge/HSTL-ICCV%202023-0f172a?style=flat-square&labelColor=8b5cf6" alt="HSTL">
-  </a>
-</p>
-
-  ---
-
-### 🧰 Tech Stack
-
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/NCCL-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Distributed%20Training-100%2B%20GPUs-blueviolet?style=flat-square" />
-  <img src="https://img.shields.io/badge/Diffusers-black?style=flat-square" />
-  <img src="https://img.shields.io/badge/DiffSynth--Studio-2B6CB0?style=flat-square" />
-  <img src="https://img.shields.io/badge/OpenGait-00AEEF?style=flat-square" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" />
-</p>
-
----
-
-### 🧪 Research Keywords
-
-<p align="left">
-  <img src="https://img.shields.io/badge/T2I-Generation-2563eb?style=flat-square" />
-  <img src="https://img.shields.io/badge/T2V-Generation-2563eb?style=flat-square" />
-  <img src="https://img.shields.io/badge/I2V-Generation-2563eb?style=flat-square" />
-  <img src="https://img.shields.io/badge/One--step-Diffusion-7c3aed?style=flat-square" />
-  <img src="https://img.shields.io/badge/Model-Distillation-7c3aed?style=flat-square" />
-</p>
-
----
-
-### 📝 Review Services
-
-<p>
-  <img src="https://img.shields.io/badge/Reviewer-CVPR-C58940?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reviewer-ECCV-C58940?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reviewer-NeurIPS-C58940?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reviewer-TPAMI-C58940?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reviewer-ACCV-C58940?style=flat-square" />
-</p>
-
----
-
-### 🔗 Links
-
-<p>
-  <a href="https://gudaochangsheng.github.io/">
-    <img src="https://img.shields.io/badge/Homepage-gudaochangsheng.github.io-C58940?style=flat-square&logo=githubpages&logoColor=white" alt="personal homepage"/>
-  </a>
-  <a href="https://scholar.google.com/citations?user=6Z66DAwAAAAJ&hl=zh-CN">
-    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="google scholar"/>
-  </a>
-  <a href="https://gudaochangsheng.blog.csdn.net/">
-  <img src="https://img.shields.io/badge/CSDN-Fans%207300+%20%7C%20Views%20110w+-FC5531?style=flat-square" alt="csdn"/>
-</a>
-  <a href="https://www.zhihu.com/people/gudaochangsheng">
-    <img src="https://img.shields.io/badge/Zhihu-Profile-0084FF?style=flat-square" alt="zhihu"/>
-  </a>
-  <a href="https://www.zhihu.com/people/gudaochangsheng">
-  <img src="https://img.shields.io/badge/Zhihu-Followers%201000+-0084FF?style=flat-square" alt="zhihu"/>
-</a>
-</p>
-
-### 🐍 Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudaochangsheng/gudaochangsheng/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gudaochangsheng/gudaochangsheng/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/gudaochangsheng/gudaochangsheng/output/github-contribution-grid-snake.svg" />
-</picture>
-
----
-
-
-> "Few recognize a tree destined for the clouds in its youth; only when it towers above the sky do they praise its height."
+> “Few recognize a tree destined for the clouds in its youth; only when it towers above the sky do they praise its height.”
